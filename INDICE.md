@@ -176,6 +176,8 @@
 - [Art. 140. · Pluralita' di danneggiati e supero del massimale](art-140.md)
 - [Art. 141. · Risarcimento del terzo trasportato](art-141.md)
 - [Art. 142. · Diritto di surroga dell'assicuratore sociale](art-142.md)
+- [Art. 142-bis. · (Informazioni sulla copertura assicurativa](art-142-bis.md)
+- [Art. 142-ter.](art-142-ter.md)
 - [Capo IV Procedure liquidative](altro/chp_XXXIII.md)
 - [Art. 143. · Denuncia di sinistro](art-143.md)
 - [Art. 144. · Azione diretta del danneggiato](art-144.md)

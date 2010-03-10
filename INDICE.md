@@ -275,7 +275,7 @@
 - [Art. 202. · Trasferimento del portafoglio fusione e scissione di imprese di riassicurazione](art-202.md)
 - [Capo IV Cooperazione con le autorita' di vigilanza degli altri Stati membri e comunicazioni alla Commissione europea](altro/chp_XLIX.md)
 - [Art. 203. · Autorizzazione relativa all'esercizio dell'attivita' assicurativa](art-203.md)
-- [Art. 204.](art-204.md)
+- [Art. 204. · (Autorizzazione relativa all'assunzione di partecipazioni in imprese di assicurazione o di riassicurazione](art-204.md)
 - [Art. 205. · Poteri di indagine in collaborazione con le autorita' di altri Stati membri](art-205.md)
 - [Art. 206. · Assistenza per l'esercizio della vigilanza supplementare](art-206.md)
 - [Art. 207. · Scambi di informazioni per l'esercizio della vigilanza supplementare](art-207.md)

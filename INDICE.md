@@ -11,7 +11,7 @@
 - [Art. 5. · Autorita' di vigilanza](art-005.md)
 - [Art. 6. · Destinatari della vigilanza](art-006.md)
 - [Art. 7. · Reclami](art-007.md)
-- [Art. 8. · Disposizioni comunitarie](art-008.md)
+- [Art. 8. · Rapporti con il diritto dell'Unione europea e integrazione nel SEVIF](art-008.md)
 - [Art. 9. · Regolamenti e altri provvedimenti](art-009.md)
 - [Art. 10. · Segreto d'ufficio e collaborazione tra autorita'](art-010.md)
 - [Titolo II ACCESSO ALL'ATTIVITA' ASSICURATIVA Capo I Disposizioni generali](altro/chp_III.md)

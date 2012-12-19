@@ -231,6 +231,7 @@
 - [Art. 169. · Effetti della liquidazione coatta di imprese di assicurazione](art-169.md)
 - [XXXIX](altro/chp_XXXIX.md)
 - [Art. 170. · Divieto di abbinamento](art-170.md)
+- [Art. 170-bis. · (Durata del contratto).](art-170-bis.md)
 - [Art. 171. · Trasferimento di proprieta' del veicolo o del natante](art-171.md)
 - [Art. 172. · Diritto di recesso](art-172.md)
 - [Capo III Assicurazione di tutela legale e assicurazione di assistenza](altro/chp_XL.md)

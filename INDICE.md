@@ -127,6 +127,7 @@
 - [Art. 85. · Albo delle imprese capogruppo](art-085.md)
 - [Art. 86. · Poteri di indagine](art-086.md)
 - [Art. 87. · Disposizioni di carattere generale o particolare](art-087.md)
+- [Art. 87-bis. · (Disposizioni applicabili all'impresa di partecipazione finanziaria mista).](art-087-bis.md)
 - [Titolo VIII BILANCIO E SCRITTURE CONTABILI Capo I Disposizioni generali sul bilancio](altro/chp_XXII.md)
 - [Art. 88. · Disposizioni applicabili](art-088.md)
 - [Art. 89. · Disposizioni particolari](art-089.md)

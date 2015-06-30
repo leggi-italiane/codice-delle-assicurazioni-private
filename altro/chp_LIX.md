@@ -1,1 +1,1 @@
-## Capo VI Effetti delle misure di risanamento e di liquidazione dell'impresa di assicurazione adottate da altri Stati membri
+## Titolo XIV VIGILANZA SULLE IMPRESE E SUGLI INTERMEDIARI Capo I Disposizioni generali

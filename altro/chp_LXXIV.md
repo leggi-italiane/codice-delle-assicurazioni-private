@@ -1,1 +1,1 @@
-## Titolo XIX DISPOSIZIONI TRIBUTARIE TRANSITORIE E FINALI Capo I Disposizioni tributarie
+## Capo III Decadenza e revoca dell'autorizzazione

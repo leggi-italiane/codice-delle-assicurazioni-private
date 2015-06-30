@@ -1,1 +1,1 @@
-## Capo II Liquidazione dei danni a cura dell'impresa designata
+## Capo IV Cooperazione con le autorita' di vigilanza degli altri Stati membri e comunicazioni alla Commissione europea e all'AEAP Sezione I Cooperazione con le autorita' di vigilanza degli altri Stati membri per la vigilanza sulle imprese di assicurazione o di riassicurazione

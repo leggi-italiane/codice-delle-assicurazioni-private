@@ -1,1 +1,1 @@
-## Capo II Obblighi di informazione
+## Capo III Risarcimento del danno

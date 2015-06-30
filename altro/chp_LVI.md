@@ -1,1 +1,1 @@
-## Capo III Decadenza e revoca dell'autorizzazione
+## Capo VI Legge applicabile

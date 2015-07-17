@@ -180,7 +180,7 @@
 - [Art. 66-sexies.1. · (Informativa e processo di controllo prudenziale)](art-066-sexies.1.md)
 - [Art. 66-septies. · ( Riassicurazione finite )](art-066-septies.md)
 - [Capo II Imprese di riassicurazione aventi la sede legale in uno Stato terzo](altro/chp_XXX.md)
-- [Art. 67. · ( Attivita' in regime di stabilimento](art-067.md)
+- [Art. 67. · ( Attivita' in regime di stabilimento )](art-067.md)
 - [Titolo VII ASSETTI PROPRIETARI Capo I Partecipazioni nelle imprese di assicurazione e di riassicurazione](altro/chp_XXXI.md)
 - [Art. 68. · Autorizzazioni](art-068.md)
 - [Art. 69. · Obblighi di comunicazione](art-069.md)

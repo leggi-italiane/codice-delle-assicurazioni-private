@@ -1,1 +1,1 @@
-## Sezione III Modelli interni completi o parziali
+## Sezione II Formula standard

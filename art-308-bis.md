@@ -1,0 +1,3 @@
+## Art. 308-bis. · (Inottemperanza alle richieste dell'IVASS o ritardo dell'esercizio delle funzioni di vigilanza).
+
+1. Fuori dai casi previsti dall'articolo 306 e dall'articolo 2638 del codice civile, chiunque non ottempera nei termini alle richieste dell'IVASS ovvero ritarda l'esercizio delle sue funzioni e' punito, se persona fisica, con la sanzione amministrativa pecuniaria da euro cinquemila ad euro cinque milioni e, se persona giuridica, con la sanzione amministrativa pecuniaria da euro trentamila al dieci per cento del fatturato. La misura della sanzione puo' essere aumentata secondo quanto previsto all'articolo 310, comma 2.

@@ -1,1 +1,1 @@
-## Capo III Regole di comportamento
+## Capo II Disposizioni generali in materia di distribuzione

@@ -1,1 +1,1 @@
-## Sezione II Classificazione ed ammissibilita' dei fondi propri
+## Sezione I Determinazione dei fondi propri

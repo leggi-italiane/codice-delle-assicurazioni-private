@@ -270,7 +270,7 @@
 - [Art. 121-bis. · (Acquisizione dal produttore delle necessarie informazioni sui prodotti assicurativi).](art-121-bis.md)
 - [Art. 121-ter. · (Disposizioni particolari in materia di Governo e controllo del prodotto).](art-121-ter.md)
 - [Capo IIIter (Requisiti supplementari per la distribuzione dei prodotti di investimento assicurativi)](altro/chp_XLIX.md)
-- [Art. 121-quater. · (Vigilanza sulla distribuzione dei prodotti di investimento assicurativi).](art-121-quater.md)
+- [Art. 121-quater. · (Vigilanza sulla distribuzione dei prodotti di investimento assicurativi)](art-121-quater.md)
 - [Art. 121-quinquies. · (Conflitti di interesse).](art-121-quinquies.md)
 - [Art. 121-sexies. · (Informativa al contraente e incentivi).](art-121-sexies.md)
 - [art. 121-septies](art-121-septies.md)

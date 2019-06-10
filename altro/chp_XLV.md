@@ -1,1 +1,1 @@
-## Sezione III Ripartizione di competenze: accordi tra Autorita' ai fini dell'esercizio della vigilanza
+## Sezione II Intermediari con residenza o sede legale in un altro Stato membro

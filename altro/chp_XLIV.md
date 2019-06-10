@@ -1,1 +1,1 @@
-## Sezione II Intermediari con residenza o sede legale in un altro Stato membro
+## Sezione I Intermediari con sede legale o residenza nel territorio della Repubblica

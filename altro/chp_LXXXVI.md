@@ -1,1 +1,1 @@
-## Capo VII Disposizioni sul risanamento e sulla liquidazione nel gruppo assicurativo
+## Capo VI Effetti delle misure di risanamento e di liquidazione dell'impresa di assicurazione adottate da altri Stati membri

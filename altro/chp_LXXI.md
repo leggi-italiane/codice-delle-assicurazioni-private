@@ -1,1 +1,1 @@
-## Sezione II Cooperazione per l'esercizio della vigilanza sul gruppo
+## Capo IV Cooperazione con le autorita' di vigilanza degli altri Stati membri e comunicazioni alla Commissione europea e all'AEAP Sezione I Cooperazione con le autorita' di vigilanza degli altri Stati membri per la vigilanza sulle imprese di assicurazione e riassicurazione e sugli intermediari di assicurazione, anche a titolo accessorio, o di riassicurazione.

@@ -16,7 +16,7 @@
 
 8. Per ciascun paese interessato, l'aggiustamento per la volatilita' dei tassi di interesse privi di rischio di cui ai commi da 4 a 7, da applicare alla valuta del paese prima dell'applicazione del fattore del 65 per cento, e' aumentato della differenza tra lo spread nazionale (country spread) corretto per il rischio e il doppio dello spread valutario corretto per il rischio.
 
-9. L'aumento di cui al comma 8 e' applicato quando la differenza descritta al medesimo comma sia positiva e lo spread nazionale corretto per il rischio superi i 100 punti base.
+9. A decorrere dall'esercizio 2019, fatte salve le disposizioni di cui all'articolo 36-octies, comma 1, l'aumento di cui al comma 8 e' applicato quando la differenza descritta al medesimo comma sia positiva e lo spread nazionale corretto per il rischio superi gli 85 punti base.
 
 10. L'impresa applica l'aggiustamento per la volatilita' maggiorata al calcolo della migliore stima degli impegni di assicurazione e di riassicurazione legati a contratti commercializzati nel mercato nazionale in questione.
 

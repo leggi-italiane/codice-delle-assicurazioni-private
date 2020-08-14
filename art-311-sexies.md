@@ -1,4 +1,4 @@
-## Art. 311-sexies. · (Sanzioni amministrative agli esponenti aziendali o al personale).
+## Art. 311-sexies. · (Sanzioni amministrative agli esponenti aziendali o al personale)
 
 1. Fermo restando quanto previsto all'articolo 325, comma 1 circa la responsabilita' delle imprese nei confronti delle quali sono accertate le violazioni, per l'inosservanza delle norme richiamate nell'articolo 310, comma 1, lettera a) si applica, salvo che il fatto costituisca reato, la sanzione amministrativa pecuniaria da cinquemila euro a cinque milioni di euro nei confronti dei soggetti che svolgono le funzioni di amministrazione, di direzione, di controllo, nonche' dei dipendenti o di coloro che operano sulla base di rapporti che ne determinano l'inserimento nell'organizzazione dell'impresa anche in forma diversa dal rapporto di lavoro subordinato quando l'inosservanza e' conseguenza della violazione di doveri propri o dell'organo di appartenenza e ricorrono una o piu' delle seguenti condizioni:
 
@@ -8,7 +8,7 @@ b) la condotta ha contribuito a determinare la mancata ottemperanza dell'impresa
 
 c) e 214-bis, comma 1;
 
-c) le violazioni riguardano obblighi imposti ai sensi dell'articolo 76 o dell'articolo 79, comma 3, o dell'articolo 191, comma 1, lettera g).
+c) le violazioni riguardano obblighi imposti ai sensi dell'articolo 76 o dell'articolo 79, comma 3, o dell'articolo 191, comma 1, lettera g) ovvero obblighi in materia di remunerazione e incentivazione, quando l'esponente o il personale e' la parte interessata.
 
 2. Nel caso in cui la condotta dei soggetti di cui al comma 1 abbia contribuito a determinare l'inosservanza dell'ordine previsto nell'articolo 311-ter da parte dell'impresa, si applica nei confronti dei soggetti stessi la sanzione amministrativa pecuniaria da cinquemila euro a cinque milioni di euro.
 

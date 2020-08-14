@@ -578,7 +578,7 @@
 - [Art. 311-ter. · (Ordine di porre termine alle violazioni).](art-311-ter.md)
 - [Art. 311-quater. · (Accertamento unitario per violazioni della stessa indole).](art-311-quater.md)
 - [Art. 311-quinquies. · (Criteri per la determinazione delle sanzioni).](art-311-quinquies.md)
-- [Art. 311-sexies. · (Sanzioni amministrative agli esponenti aziendali o al personale).](art-311-sexies.md)
+- [Art. 311-sexies. · (Sanzioni amministrative agli esponenti aziendali o al personale)](art-311-sexies.md)
 - [art. 311-septies](art-311-septies.md)
 - [Capo III Assicurazione obbligatoria per i veicoli a motore e i natanti CAPO ABROGATO DAL D.LGS. 21 MAGGIO 2018, N. 68](altro/chp_XCV.md)
 - [Capo IV Trasparenza delle operazioni e protezione dell'assicurato CAPO ABROGATO DAL D.LGS. 21 MAGGIO 2018, N. 68](altro/chp_XCVI.md)

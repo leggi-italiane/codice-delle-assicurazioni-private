@@ -1,12 +1,12 @@
-## Art. 10-quater. · (Sistemi interni di segnalazione delle violazioni).
+## Art. 10-quater. · (Sistemi interni di segnalazione delle violazioni)
 
-1. Le imprese di assicurazione o di riassicurazione, gli intermediari assicurativi e riassicurativi, inclusi gli intermediari assicurativi a titolo accessorio, adottano procedure specifiche per la segnalazione al proprio interno, da parte del personale, di atti o fatti che possano costituire violazioni delle norme disciplinanti l'attivita' svolta, di cui al presente codice.
+1. Le imprese di assicurazione o di riassicurazione e le ultime societa' controllanti di cui all'articolo 210, comma 2, gli intermediari assicurativi e riassicurativi, inclusi gli intermediari assicurativi a titolo accessorio, adottano procedure specifiche per la segnalazione al proprio interno, da parte del personale, di atti o fatti che possano costituire violazioni delle norme disciplinanti l'attivita' assicurativa e distributiva svolta.
 
 2. Le procedure previste al comma 1 sono idonee a garantire:
 
 a) la riservatezza dei dati personali del segnalante e del presunto responsabile della violazione, ferme restando le regole che disciplinano le indagini o i procedimenti avviati dall'autorita' amministrativa o giudiziaria in relazione ai fatti oggetto della segnalazione;
 
-b) la protezione adeguata dei dipendenti dei soggetti di cui al comma 1 e, ove possibile, di altre persone che riferiscono di violazioni commesse all'interno degli stessi almeno contro ritorsioni, discriminazioni e altri tipi di trattamento iniquo;
+b) la protezione adeguata del personale dei soggetti di cui al comma 1 e, ove possibile, di altre persone che riferiscono di violazioni commesse all'interno degli stessi almeno contro ritorsioni, discriminazioni e altri tipi di trattamento iniquo;
 
 c) un canale specifico, indipendente ed autonomo per la segnalazione.
 

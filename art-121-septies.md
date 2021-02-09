@@ -1,4 +1,4 @@
-## Art. 121-septies. · (Valutazione dell'adeguatezza e dell'appropriatezza del prodotto assicurativo e comunicazione ai clienti).
+## Art. 121-septies. · (Valutazione dell'adeguatezza e dell'appropriatezza del prodotto assicurativo e comunicazione ai clienti)
 
 1. L'IVASS stabilisce con il regolamento di cui all'articolo 121-quater i casi in cui l'impresa di assicurazione o l'intermediario assicurativo sono obbligati a fornire consulenza per la distribuzione del prodotto di investimento assicurativo.
 
@@ -12,7 +12,7 @@
 
 6. L'intermediario assicurativo o l'impresa di assicurazione informa il contraente se ritiene, sulla base delle informazioni ottenute a norma del comma 4, che il prodotto non sia appropriato al contraente stesso. L'intermediario assicurativo o l'impresa di assicurazione informano altresi' il cliente, ai sensi dalla valutazione di cui all'articolo 30-decies, della fascia di clientela alla quale il prodotto non puo' essere distribuito.
 
-7. Se il contraente non fornisce le informazioni di cui ai commi 2 e 4 o fornisce informazioni insufficienti circa le sue conoscenze ed esperienze, l'intermediario assicurativo o l'impresa di assicurazione lo informa che tale circostanza pregiudica la capacita' dell'intermediario assicurativo o dell'impresa di assicurazione di valutare se il prodotto sia appropriato alle esigenze del contraente stesso.
+7. Se il contraente non fornisce le informazioni di cui al comma 4 o fornisce informazioni insufficienti circa le sue conoscenze ed esperienze, l'intermediario assicurativo o l'impresa di assicurazione lo informa che tale circostanza pregiudica la capacita' dell'intermediario assicurativo o dell'impresa di assicurazione di valutare se il prodotto sia appropriato alle esigenze del contraente stesso.
 
 8. L'intermediario assicurativo o l'impresa di assicurazione mantiene evidenza dei documenti in cui sono precisati i diritti e gli obblighi delle parti nonche' delle altre condizioni alle quali l'intermediario assicurativo o l'impresa di assicurazione fornira' servizi al contraente. I diritti e gli obblighi delle parti del contratto possono essere incorporati attraverso riferimento ad altri documenti o testi normativi.
 

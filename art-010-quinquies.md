@@ -1,8 +1,8 @@
-## Art. 10-quinquies. · (Procedura di segnalazione di violazioni).
+## Art. 10-quinquies. · (Procedura di segnalazione di violazioni)
 
 1. L'IVASS:
 
-a) riceve segnalazioni da parte dei dipendenti dei soggetti di cui all'articolo 10-quater, comma 1, riguardanti violazioni delle norme del presente codice, nonche' di disposizioni dell'Unione europea direttamente applicabili;
+a) riceve segnalazioni da parte del personale dei soggetti di cui all'articolo 10-quater, comma 1, riguardanti violazioni delle norme del presente codice, nonche' di disposizioni dell'Unione europea direttamente applicabili;
 
 b) stabilisce condizioni, limiti e procedure per la ricezione delle segnalazioni;
 

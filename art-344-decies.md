@@ -20,7 +20,7 @@ b) le riserve tecniche, previa deduzione degli importi recuperabili da contratti
 
 8. L'impresa che applica il comma 1:
 
-a) non applica l'articolo 244-decies;
+a) non applica l'articolo 344-novies;
 
 b) se non puo' soddisfare il Requisito Patrimoniale di Solvibilita' senza applicare la deduzione transitoria, presenta una relazione annuale all'IVASS concernente le misure adottate e i progressi realizzati per ristabilire, alla fine del periodo di transizione di cui al comma 4, un livello di fondi propri ammissibili a copertura del Requisito Patrimoniale di Solvibilita' o per ridurre il profilo di rischio dell'impresa al fine di ripristinare l'osservanza del Requisito Patrimoniale di Solvibilita';
 

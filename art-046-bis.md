@@ -16,6 +16,10 @@ c) l'aggiustamento per la capacita' di assorbimento di perdite delle riserve tec
 
 5. Se la richiesta di autorizzazione si riferisce ad un modello interno parziale, i requisiti di cui agli articoli 46-novies, 46-decies, 46-undecies, 46-duodecies, 46-terdecies, 46-quaterdecies sono adeguati all'applicazione limitata del modello.
 
+5-bis. L'IVASS informa l'AEAP in merito alla richiesta di autorizzazione all'utilizzo o alla modifica di un modello interno.
+
+L'IVASS puo' chiedere all'AEAP assistenza tecnica per la decisione sulla domanda
+
 6. L'IVASS rilascia l'autorizzazione di cui al comma 1 entro sei mesi dal ricevimento della richiesta completa della documentazione previo accertamento della adeguatezza dei sistemi di identificazione, misurazione, monitoraggio, gestione e segnalazione dei rischi dell'impresa ed in particolare della conformita' del modello interno ai requisiti di cui ai commi 4 e 5.
 
 7. In caso di diniego dell'autorizzazione all'utilizzo del modello interno, l'IVASS provvede con decisione motivata.

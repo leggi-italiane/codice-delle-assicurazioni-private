@@ -298,7 +298,7 @@
 - [Art. 136.](art-136.md)
 - [Capo III Risarcimento del danno](altro/chp_LIII.md)
 - [Art. 137. · Danno patrimoniale](art-137.md)
-- [Art. 138. · (Danno non patrimoniale per lesioni di non lieve entita').](art-138.md)
+- [Art. 138. · (Danno non patrimoniale per lesioni di non lieve entita')](art-138.md)
 - [Art. 139. · (Danno non patrimoniale per lesioni di lieve entita')](art-139.md)
 - [Art. 140. · Pluralita' di danneggiati e supero del massimale](art-140.md)
 - [Art. 141. · Risarcimento del terzo trasportato](art-141.md)

@@ -605,7 +605,7 @@
 - [Art. 321. · Doveri degli organi di controllo](art-321.md)
 - [Art. 322. · Doveri del revisore legale e della societa' di revisione legale](art-322.md)
 - [Capo VI Sanzioni amministrative pecuniarie ed altre misure per violazioni riguardanti la distribuzione assicurativa](altro/chp_XCIX.md)
-- [art. 324](art-324.md)
+- [Art. 324.](art-324.md)
 - [art. 324-bis](art-324-bis.md)
 - [Art. 324-ter. · (Principio della rilevanza della violazione).](art-324-ter.md)
 - [Art. 324-quater. · (Ordine di porre termine alle violazioni).](art-324-quater.md)

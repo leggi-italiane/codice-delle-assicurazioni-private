@@ -18,4 +18,4 @@ b) nel caso in cui gli interventi adottati siano risultati inidonei ad eliminare
 
 c) nel caso in cui l'impresa ne abbia gia' usufruito per violazioni della stessa indole sulla base di provvedimento esecutivo emesso nei tre anni precedenti.
 
-6. Le disposizioni di cui ai commi 1, 2, 3, 4 e 5, si applicano anche nei confronti degli intermediari in caso di violazione degli articoli, 109, 117, 119-bis, comma 1, 119-ter, 120, 120-bis, 120-ter, 120-quater, 121, 131, 170, 185, 185-bis e 185-ter, soggetta all'applicazione di una delle sanzioni di cui all'articolo 324, comma 1.
+6. La disposizione di cui al comma 1 si applica anche nei confronti degli intermediari in caso di violazione degli articoli, 109, 117, 119-bis, comma 1, 119-ter, 120, 120-bis, 120-ter, 120-quater, 121, 131, 170, 185, 185-bis e 185-ter, soggetta all'applicazione di una delle sanzioni di cui all'articolo 324, comma 1.

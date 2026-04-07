@@ -279,7 +279,7 @@
 - [Art. 121-octies. · (Protocollo d'intesa).](art-121-octies.md)
 - [Titolo X ASSICURAZIONE OBBLIGATORIA PER I VEICOLI A MOTORE E I NATANTI Capo I Obbligo di assicurazione](altro/chp_LI.md)
 - [Art. 122. · Veicoli a motore](art-122.md)
-- [Art. 122-bis. · (Deroghe).](art-122-bis.md)
+- [Art. 122-bis. · (Deroghe)](art-122-bis.md)
 - [Art. 123. · Natanti](art-123.md)
 - [Art. 124. · Gare e competizioni sportive](art-124.md)
 - [Art. 125. · Veicoli e natanti immatricolati o registrati in Stati esteri](art-125.md)

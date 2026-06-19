@@ -597,7 +597,7 @@
 - [Art. 311. · (Assetti proprietari).](art-311.md)
 - [Art. 311-bis. · (Principio della rilevanza della violazione).](art-311-bis.md)
 - [Art. 311-ter. · (Ordine di porre termine alle violazioni)](art-311-ter.md)
-- [Art. 311-quater. · (Accertamento unitario per violazioni della stessa indole).](art-311-quater.md)
+- [Art. 311-quater. · (Accertamento unitario per violazioni della stessa indole)](art-311-quater.md)
 - [Art. 311-quinquies. · (Criteri per la determinazione delle sanzioni).](art-311-quinquies.md)
 - [Art. 311-sexies. · (Sanzioni amministrative agli esponenti aziendali o al personale)](art-311-sexies.md)
 - [art. 311-septies](art-311-septies.md)

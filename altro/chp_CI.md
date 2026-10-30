@@ -1,1 +1,1 @@
-## Capo VIII Disposizioni in materia disciplinare per i periti assicurativi
+## Capo VII Disposizioni generali in materia di sanzioni amministrative
